@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=Ultra&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=TASA+Explorer:wght@400..800&family=Ultra&display=swap');
+
+body {
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+}
+
+main {
+    flex: 1 0 auto;
+    background-color: var(--color4); 
+}
+
+.sidenav{
+    background-color: var(--color3);
+
+}
+
+.brand-logo{
+    left: 20px;
+}
+
+:root {
+    --color1: #aa60b2;
+    --color2: #d875ac;
+    --color3: #ffa8bd;
+    --color4: #ffe1da;
+    --color5: #ffffee; 
+    --color6: #ffd181;
+    --color7: #e4e0e3;
+    --color8: #c2185b;
+}
+
+p {
+    font-family: "TASA Explorer", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 16px;
+    color: #333333;
+}
+
+.titulo {
+    font-family: "Bowlby One SC", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 60px;
+    color: #c2185b;
+    margin-bottom: 10px;
+}
+
+.subtitulo {
+    font-family: "Luckiest Guy", cursive;
+    font-weight: 700;
+    font-style: normal;
+    color: #ffa8bd;
+}
+
+a {
+    color: #ffffee;
+}
+
+.titulo {
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 1rem;
+    font-size: 1.8rem;
+}

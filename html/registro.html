@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+    <link rel="stylesheet" href="/assets/css/footer.css">
+    <link rel="stylesheet" href="/assets/css/header.css">
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <link rel="stylesheet" href="/assets/css/formularios.css">
+</head>
+</head>
+<body>
+    <header>
+        <nav>
+  <div class="nav-wrapper">
+    <a href="../index.html" class="brand-logo titulo">TORTITAS.CL</a>
+
+    <a href="#" data-target="mobile-demo" class="sidenav-trigger">
+      <i class="material-icons">menu</i>
+    </a>
+
+    <ul id="nav-mobile" class="right hide-on-med-and-down">
+      <li><a href="login.html">Iniciar Sesión</a></li>
+      <li><a href="registro.html">Registro</a></li>
+      <li><a href="productos.html">Productos</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+      <li><a href="blog.html">Blogs</a></li>
+    </ul>
+  </div>
+</nav>
+<ul class="sidenav" id="mobile-demo">
+  <li><a href="login.html">Iniciar Sesión</a></li>
+  <li><a href="registro.html">Registro</a></li>
+  <li><a href="productos.html">Productos</a></li>
+  <li><a href="contacto.html">Contacto</a></li>
+  <li><a href="blog.html">Blogs</a></li>
+</ul>
+
+    </header>
+    <main>   
+    <div class="centered-container">
+      <div class="row contact-form-container">
+        <div class="col s12 m8 offset-m2 l6 offset-l3">
+          <div class="card">
+            <div class="card-content">
+              <span class="card-title titulo">Registrarse</span>
+              <form id="formRegistro">
+                <div class="input-field">
+                  <input id="nombreRegistro" type="text" class="validate" required>
+                  <label for="nombre">Nombre completo</label>
+                </div>
+                <div class="input-field">
+                  <input id="emailRegistro" type="email" class="validate" required>
+                  <label for="email">Correo</label>
+                </div>
+                <div class="input-field">
+                  <input id="idPass" type="password" class="validate" required>
+                  <label for="idPass">Contraseña</label>
+                </div>
+                <div class="input-field">
+                  <input id="idPass2" type="password" class="validate" required>
+                  <label for="idPass2">Confirmar Contraseña</label>
+                </div>
+                <div class="terminos-check">
+                  <label>
+                    <input id="regTerminos" type="checkbox" class="filled-in" />
+                    <span>Acepto términos</span>
+                  </label>
+                </div>
+                <button class="btn waves-effect waves-light" type="submit">
+                  Registrar
+                </button>
+                <p>¿Ya tienes una cuenta? <a href="login.html">Iniciar Sesión</a></p>
+              </form>
+              <div id="erroresRegistro"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    </main>
+    
+    
+
+    <footer class="page-footer">
+        <div class="container">
+            <div class="row">
+                <div class="col l6 s12">
+                    <h5 class="white-text subtitulo">TORTITAS</h5>
+                    <p class="grey-text text-lighten-4">
+                        Lo mejor en reposteria en Chile
+                    </p>
+                    <p class="grey-text text-lighten-4">
+                        contactoTortitas@gmail.com <br>
+                        +56 9 1234 5678 <br>
+                        Santiago, Chile
+                    </p>
+                </div>
+                <div class="col l4 offset-l2 s12">
+                    <h5 class="white-text subtitulo">Enlaces</h5>
+                    <ul>
+                        <li><a href="../index.html">Inicio</a></li>
+                        <li><a href="productos.html">Productos</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                        <li><a href="blog.html">Blogs</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-copyright">
+            <div class="container">
+                © 2025 TORTITAS
+            </div>
+        </div>
+    </footer>
+    
+</body>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+<script src="../assets/js/registro.js"></script>
+<script src="../assets/js/main.js"></script>
+</html>

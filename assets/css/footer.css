@@ -1,0 +1,8 @@
+footer.page-footer {
+    background-color: var(--color3);
+    
+}
+
+footer a:hover {
+    color: var(--color4); 
+}

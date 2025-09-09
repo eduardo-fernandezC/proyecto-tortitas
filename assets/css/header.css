@@ -1,0 +1,7 @@
+nav {
+    background-color: var(--color3);
+}
+
+header a:hover {
+    color: var(--color4); 
+}

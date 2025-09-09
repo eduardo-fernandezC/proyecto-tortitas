@@ -1,0 +1,73 @@
+body {
+  background-color: #fff0f5; 
+}
+
+main {
+  padding: 40px 0;
+}
+.contact-header {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: #fad2e0;
+  border-radius: 16px;
+  margin: 30px auto;
+  max-width: 800px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  margin-bottom: 30px;
+}
+
+.contact-form-container .card {
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  background-color: #e4e0e3; 
+  transition: transform 0.3s ease;
+}
+.contact-form-container .card:hover {
+  transform: translateY(-4px);
+}
+.card{
+    background-color: #fad2e0 !important;
+    border-radius: 0 8px 25px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+.card-content {
+    color: #333333;
+}
+.card-title {
+  font-size: 1.8rem;
+  color: #c2185b; 
+  font-weight: 600;
+}
+
+.input-field input,
+.input-field textarea {
+  border-bottom: 1px solid #ec407a !important;
+  box-shadow: none !important;
+}
+
+.input-field input:focus,
+.input-field textarea:focus {
+  border-bottom: 2px solid #d81b60 !important;
+}
+
+.terminos-check {
+  margin-top: 15px;
+  text-align: right;
+}
+
+button.btn {
+  background-color: #ec407a; 
+  border-radius: 20px;
+  padding: 0 25px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+button.btn:hover {
+  background-color: #d81b60; 
+}
+
+form a {
+  color: #c2185b;
+}
